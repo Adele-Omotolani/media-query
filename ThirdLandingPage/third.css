@@ -1,0 +1,677 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* height: 100vh; */
+    width: 100%;
+    /* background-color: grey; */
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    width: 100%;
+    height: 90px;
+    background-color: #3DBEFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headerWrapper{
+    width: 95%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    height: 80px;
+    width: 140px;
+    /* background-color: greenyellow; */
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    & h2{
+        font-size: 25px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont,
+         'Segoe UI', Roboto, Oxygen, Ubuntu,
+         Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         font-weight: 600;
+         color: white;
+    }
+}
+.headerLeft{
+    height: 70px;
+    width: 350px;
+    /* background-color: red; */
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+
+    & img{
+        display: none;
+    }
+    
+    & .navs{
+        font-size: 16px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont,
+         'Segoe UI', Roboto, Oxygen, Ubuntu,
+         Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         font-weight: 600;
+         cursor: pointer;
+         color: white;
+    }
+    & .cnt{
+        height: 40px;
+        width: 110px;
+        background-color: #a6def9;
+        border: none;
+        border-radius: 50px;
+        font-size: 15px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont,
+         'Segoe UI', Roboto, Oxygen, Ubuntu,
+         Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+         font-weight: 600;
+         cursor: pointer;
+         color: white;
+    }
+}
+.sunny-Hero{
+    height: 550px;
+    width: 100%;
+    background-image: url(../ThirdLandingPage/image-header.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+
+}
+.heroText{
+    height: 400px;
+    /* background-color: red; */
+    gap: 70px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    & .arrimgholder{
+        height: 200px;
+        width: 150px;
+        /* background-color: green; */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        & .arrImg{
+            height: 200px;
+            width: 60px;
+    
+            & img{
+                height: 100%;
+                width: 100%;
+                object-fit:fill;
+            }
+        }
+    }
+ 
+
+    & h1{
+        font-size: 45px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-weight: bolder;
+         cursor: pointer;
+         color: white;
+       
+    }
+}
+.nextsec{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: auto;
+    & .box{
+        height: 450px;
+        width: 50%;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        & img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+        & h1{
+            font-size: 35px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-weight: bolder;
+             cursor: pointer;
+             width: 400px;
+             /* background-color: red; */
+           
+        }
+        & p{
+            font-size: 18px;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-weight:600;
+             cursor: pointer;
+             width: 400px;
+             /* background-color: red; */
+             height: 150px;
+             line-height: 35px;
+        }
+        & h3{
+            font-size: 15px;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            font-weight:bolder;
+             text-decoration: underline;
+             text-decoration-thickness: 4px;
+             text-decoration-color:yellow;
+             width: 400px;
+             /* background-color: red; */
+            
+        }
+    }
+    /* & .box1{
+        height: 500px;
+        width: 45%;
+        background-color: red;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+        & .imgbox{
+            height: 300px;
+            width: 80%;
+            & img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+    } */
+  
+}
+.imgtext{
+    width: 400px;
+    height: 120px;
+    /* background-color: green; */
+    text-align: center;
+    & p{
+        font-size: 20px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight:600;
+         cursor: pointer;
+    }
+    & h3{
+        font-size: 25px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-weight:bolder;
+      
+        
+    }
+}
+.box1 {
+    height: 450px;
+    width: 50%;
+    background-color: #5cd0ff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center;  */
+
+    & .imgbox {
+        width: 60%;
+        height: 330px; 
+        
+
+        & img {
+            width: 100%;
+            height: 100%;
+            object-fit:contain;
+          
+        }
+    }
+    & .imgtext {
+        width: 60%;
+        /* background-color: green; */
+        text-align: center;
+       
+
+        & h3 {
+            font-size: 25px;
+            font-weight:bolder;
+          
+        }
+
+        & p {
+            font-size: 18px;
+            
+        }
+    }
+}
+.thirdSec{
+    height:550px;
+    width: 100%;
+    /* background-color: green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.thirdSecWrapper{
+    height:450px;
+    width: 90%;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    & h3{
+        font-size: 25px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-weight:bolder;
+        color: rgb(96, 95, 95);
+        margin-top: 30px;
+
+    }
+}
+.proBoxHolder{
+    height: 350px;
+    width: 100%;
+    display: flex;
+    /* background-color: bisque; */
+    justify-content: space-between;
+    align-items: center;
+}
+.proBox{
+    height: 300px;
+    width: 350px;
+    /* background-color: red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+
+    & p{
+        font-size: 19px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight:600;
+        color: rgb(96, 95, 95);
+        line-height: 35px;
+    }
+}
+.propic{
+    height: 80px;
+    width: 80px;
+    border-radius: 80px;
+
+    & img{
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 80px;
+    }
+}
+.lastText{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* background-color: rgb(90, 66, 5); */
+
+    & h4{
+        font-size: 20px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        font-weight:600;
+    }
+    & h5{
+        font-size: 15px;
+        font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight:600;
+        color: rgb(96, 95, 95);
+    }
+}
+.fourthimgHolder{
+    height: 350px;
+    width: 100%;
+    display: flex;
+    /* background-color: blue; */
+    align-items: center;
+
+    /* flex-wrap: wrap; */
+
+    & .leftImage{
+        height: 350px;
+        width: 50%;
+        background-color: red;
+        display: flex;
+        & .fourthImg{
+            height: 350px;
+            width: 400px;
+            & img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+
+    & .rightImage{
+        height: 350px;
+        width: 50%;
+        display: flex;
+        /* background-color: yellow; */
+        & .fourthImg{
+            height: 350px;
+            width: 400px;
+            & img{
+                height: 100%;
+                width: 100%;
+                object-fit: cover;
+            }
+        }
+    }
+  
+}
+.footer{
+    height:300px;
+    width: 100%;
+    background-color: #90D4C5;
+    color: #287062;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 15px;
+    & h2{
+        color: #287062;
+        font-size: 30px;
+        font-family:system-ui, -apple-system,
+         BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+         'Open Sans', 'Helvetica Neue', sans-serif;
+        font-weight:600;
+    }
+    & .footerNavs{
+        display: flex;
+        height: 50px;
+        width: 250px;
+        justify-content: space-between;
+        & .fnavs{
+            font: size 18px;
+            font-family:system-ui, -apple-system,
+            BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+            'Open Sans', 'Helvetica Neue', sans-serif;
+           font-weight:600;
+        }
+
+        & .fnavs:hover{
+            color: white;
+            cursor: pointer;
+        }
+    }
+  
+}
+.footerIcons{
+    width: 150px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    & .icon{
+        height: 20px;
+        width: 20px;
+        & img{
+            height: 100%;
+            width: 100%;
+        }
+    }
+}
+
+@media (max-width:650px) {
+    .logo{
+        height: 80px;
+        width: 140px;
+        align-items: center;
+        & h2{
+            font-size: 20px;
+        }
+    }
+    .headerLeft{
+        width: 35px;
+        height: 30px;
+        /* background-color: red; */
+        & .navs{
+            display: none;
+        }
+        & .cnt{
+            display: none;
+        }
+        & img{
+            display: flex;
+            height: 100%;
+            width: 100%;
+        }
+    }
+    .sunny-Hero{
+        height: 300px;
+      
+        & .heroText{
+            height: 200px;
+            /* background-color: red; */
+            gap: 20px;
+        }
+        & .arrimgholder{
+            height: 100px;
+            /* background-color: blue; */
+         
+            & .arrImg{
+                height: 80px;
+                width: 30px;
+        
+                & img{
+                    height: 100%;
+                    width: 100%;
+                    object-fit:fill;
+                }
+            }
+        }
+        & h1{
+            font-size: 25px;
+            /* margin-bottom: 120px; */
+        }
+    }
+    .nextsec{
+        flex-direction: column;
+     
+        & .box{
+            width: 100%;
+            height: 300px;
+           gap: 20px;
+           display: flex;
+           justify-content: center;
+            & h1{
+                font-size: 25px;
+                 width: 300px;
+                 display: flex;
+                justify-content: center;
+                text-align: center;
+                 /* background-color: red; */
+               
+            }
+            & p{
+                font-size: 15px;
+                 width: 300px;
+                 /* background-color: red; */
+                 height: 100px;
+                 line-height: 25px;
+                 display: flex;
+                justify-content: center;
+                text-align: center;
+            }
+            & h3{
+                font-size: 12px;
+                 width: 300px;
+                 height: 50px;
+                 display: flex;
+                 align-items: center;
+                 justify-content: center;
+                 /* background-color: red; */
+                
+            }
+        }
+    }
+   
+    .box1{
+        width: 100%;
+       
+        & .imgbox {
+            width: 60%;
+            height: 250px; 
+            
+    
+            & img {
+                width: 100%;
+                height: 100%;
+                object-fit:contain;
+              
+            }
+        }
+       
+        .imgtext {
+            & p{
+                font-size: 15px;
+    
+            
+            }
+            & h3{
+                font-size: 18px;
+    
+            }
+        }
+    }
+    .thirdSec{
+        height:auto;
+        
+    }
+    .thirdSecWrapper{
+        height: 850px; 
+        & h3{
+            font-size: 22px;
+        }
+       
+    }
+    .proBoxHolder{
+        height: 750px;
+        flex-direction: column;
+       
+    }
+    .proBox{
+        width: 100%;
+        height: 220px;
+
+        & p{
+            line-height: 20px;
+            font-size: 15px;
+        }
+
+    }
+    .fourthimgHolder{
+        height: 300px;
+        /* background-color: yellow; */
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 30px;
+        /* gap: 0px; */
+        & .leftImage{
+            height: 150px;
+            width: 100%;
+            & .fourthImg{
+                height: 150px;
+                width: 400px;
+            }
+        }
+       & .rightImage{
+        height: 150px;
+        width: 100%;
+        & .fourthImg{
+            height: 150px;
+            width: 400px;
+        }
+       }
+    }
+}
+@media (min-width: 651px) and (max-width:1024px) {
+  .nextsec{
+
+    & .box{
+        align-items: center;
+        
+        & h1,p,h3{
+            width: fit-content;
+            text-align: center;
+        }
+
+    }
+  }
+ .box1{
+    & .imgbox {
+        height: 300px; 
+        
+
+        & img {
+            width: 100%;
+            height: 100%;
+            object-fit:contain;
+          
+        }
+   
+    }
+    .imgtext{
+        /* height: 130px; */
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        /* background-color: red; */
+        & h3 {
+            font-size: 23px;
+          
+          
+        }
+
+        & p {
+            font-size: 15px;
+            
+        }
+    }
+ }
+ .thirdSec{
+    height: auto;
+ 
+ }
+ .thirdSecWrapper{
+    height: 400px; 
+
+   /* background-color: red; */
+}
+.proBoxHolder{
+    height: 300px;
+  /* background-color: brown; */
+}
+ .proBox{
+    height: 250px;
+    /* background-color: yellow; */
+    & p{
+        line-height: 20px;
+        font-size: 15px;
+    }
+
+}
+    
+}
